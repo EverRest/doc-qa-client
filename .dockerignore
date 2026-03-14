@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Qdrant local storage (mounted as volume instead)
+qdrant_storage/
+
+# Git
+.git/
+.gitignore
+
+# Environment (injected via docker-compose)
+.env
+.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Docs
+*.md
+!README.md
+
+# Output
+output/
+
+# Application logs
+logs/
